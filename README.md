@@ -43,13 +43,13 @@ Hybrid semantic retrieval and candidate ranking system built with FAISS vector i
 
 The most recently pushed eligible public repository.
 
-### [forensic-ai-guard](https://github.com/Navaneethan-P/forensic-ai-guard)
+### [Pawpals](https://github.com/Navaneethan-P/Pawpals)
 
-Advanced digital threat detection and cyber-forensics platform.
+No public description supplied.
 
-`TypeScript` · `★ 0` · Last code push: **26 Nov 2026**
+`Not specified` · `★ 0` · Last code push: **30 Nov 2026**
 
-<sub>INDEX REFRESHED: 30 Nov 2026 · 08:41 UTC · SOURCE: PUBLIC GITHUB REPOSITORY METADATA</sub>
+<sub>INDEX REFRESHED: 01 Dec 2026 · 02:33 UTC · SOURCE: PUBLIC GITHUB REPOSITORY METADATA</sub>
 <!-- DOSSIER:END -->
 
 ## 03 / FIELD NOTES
