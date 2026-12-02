@@ -43,13 +43,13 @@ Hybrid semantic retrieval and candidate ranking system built with FAISS vector i
 
 The most recently pushed eligible public repository.
 
-### [Pawpals](https://github.com/Navaneethan-P/Pawpals)
+### [Problems-Map](https://github.com/Navaneethan-P/Problems-Map)
 
 No public description supplied.
 
-`Not specified` · `★ 0` · Last code push: **30 Nov 2026**
+`TypeScript` · `★ 0` · Last code push: **01 Dec 2026**
 
-<sub>INDEX REFRESHED: 01 Dec 2026 · 02:33 UTC · SOURCE: PUBLIC GITHUB REPOSITORY METADATA</sub>
+<sub>INDEX REFRESHED: 02 Dec 2026 · 03:00 UTC · SOURCE: PUBLIC GITHUB REPOSITORY METADATA</sub>
 <!-- DOSSIER:END -->
 
 ## 03 / FIELD NOTES
