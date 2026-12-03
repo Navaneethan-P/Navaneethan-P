@@ -1,7 +1,5 @@
 <div align="center">
 
-# NAVANEETHAN.P
-
 `SUBJECT: UNCLASSIFIED` · `SIGNAL STATUS: ACTIVE`
 
 **Curiosity → Experiments → Engineering → Reality**
@@ -17,40 +15,15 @@ I don't work within a single technical boundary. Some days it's software. Some d
 
 Curated projects selected for inspection.
 
-### CASE FILE / 01 — [FirstRun](https://github.com/Navaneethan-P/FirstRun)
+### CASE FILE /  — [Repositories](https://github.com/Navaneethan-P?tab=repositories)
 
-A Python CLI that statically checks software repositories for first-run and onboarding issues — without executing repository code.
-
-`Python` · `★ 1` · `PUSHED 16 OCT 2026`
-
----
-
-### CASE FILE / 02 — [Phonepad](https://github.com/Navaneethan-P/Phonepad)
-
-Turns an Android phone into an Xbox 360-compatible controller for Windows over Wi-Fi, hotspot, or USB tethering using ViGEmBus.
-
-`Not specified` · `★ 0` · `PUSHED 24 NOV 2026`
-
----
-
-### CASE FILE / 03 — [Intelligent-Candidate-Discovery](https://github.com/Navaneethan-P/Intelligent-Candidate-Discovery)
-
-Hybrid semantic retrieval and candidate ranking system built with FAISS vector indexing, SentenceTransformers, and behavioral decay modeling.
-
-`Python` · `★ 1` · `PUSHED 21 JUN 2026`
 
 ## 02 / LATEST SIGNAL
 
-The most recently pushed eligible public repository.
-
-### [Problems-Map](https://github.com/Navaneethan-P/Problems-Map)
 
 No public description supplied.
 
-`TypeScript` · `★ 0` · Last code push: **01 Dec 2026**
 
-<sub>INDEX REFRESHED: 02 Dec 2026 · 03:00 UTC · SOURCE: PUBLIC GITHUB REPOSITORY METADATA</sub>
-<!-- DOSSIER:END -->
 
 ## 03 / FIELD NOTES
 
@@ -63,7 +36,7 @@ No public description supplied.
 
 Languages, tools, and engineering areas represented across public repositories.
 
-**Languages:** Python, TypeScript, JavaScript  
+**Languages:** Java , C , Python, TypeScript, JavaScript  
 **Workflow:** Git, automated tests, static checks, repository documentation  
 **Areas explored:** Software engineering · AI-assisted systems · Developer tooling · Web and desktop software · Android & Windows integration · Security-oriented exploration
 
