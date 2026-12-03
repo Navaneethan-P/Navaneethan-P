@@ -1,6 +1,6 @@
 <div align="center">
 
-`SUBJECT: UNCLASSIFIED` · `SIGNAL STATUS: ACTIVE`
+`SIGNAL STATUS: ACTIVE`
 
 **Curiosity → Experiments → Engineering → Reality**
 
